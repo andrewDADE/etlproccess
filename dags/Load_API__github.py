@@ -62,3 +62,4 @@ upload_task = PythonOperator(
 )
 
 upload_task
+print('Hello WORLD')
